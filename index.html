@@ -184,6 +184,9 @@
   .daymap iframe { height: 300px; }
   .venuemap iframe { height: 320px; margin: 14px 0 4px; }
   .spotembed iframe { height: 380px; margin: 6px 0 2px; border-radius: 12px; }
+  .ytembed { margin: 8px 0 2px; }
+  .ytembed iframe { width: 100%; aspect-ratio: 16 / 9; height: auto; border: 1px solid var(--line); border-radius: 12px; display: block; }
+  .embed-label { font-size: 13px; font-weight: 700; color: var(--rose); margin: 20px 0 6px; }
   @media (prefers-reduced-motion: no-preference) {
     .hero h1 { animation: rise .7s ease-out both; }
     @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
@@ -234,10 +237,16 @@
     <a href="https://www.youtube.com/playlist?list=PL-_n4BHEzsy4WeEbRci5RUXwqRKXhN_a2"><span>▶</span>YouTube セットリスト</a>
     <a href="https://music.apple.com/us/playlist/bruno-mars-the-romantic-tour-set-list/pl.06e90f4d367948eb884a988508038e1e"><span>♫</span>Apple Music</a>
   </div>
+  <p class="embed-label">♫ Spotifyで音源をまとめ聴き（セットリスト順）</p>
   <div class="spotembed">
     <iframe title="セットリスト プレイリスト" loading="lazy" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" src="https://open.spotify.com/embed/playlist/7EejxAypaOLGursijJEEeK?utm_source=generator&theme=0"></iframe>
   </div>
   <p class="embed-note">再生には無料のSpotifyログインが必要な場合があります。上のボタンからアプリでも開けます。</p>
+  <p class="embed-label">▶ YouTubeでMV映像を連続再生（ライブ順：24K Magic → … → APT.）</p>
+  <div class="ytembed">
+    <iframe title="定番MVプレイリスト" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen src="https://www.youtube-nocookie.com/embed/UqyT8IEBkvY?playlist=nPvuNsRccVw,PMivT7MJ41M,adLGHcj_fmA,kPa7bsKwL-c,ekzHIouo8Q4,e-fA-gBCkj0,LjhCEhWiKXk,OPf0YbXqDm0,ekr2nIex040&rel=0"></iframe>
+  </div>
+  <p class="embed-note">プレイヤー右上のリストから曲を選べます。次の曲へ自動で進みます。</p>
 
   <h3>序盤 — 新アルバム『The Romantic』ゾーン</h3>
   <table class="setlist">
